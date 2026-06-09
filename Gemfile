@@ -67,7 +67,7 @@ gem "awesome_nested_set", "~> 3.8.0"
 gem "closure_tree", "~> 9.0.0"
 gem "rubytree", "~> 2.1.0"
 
-gem "addressable", "~> 2.8.0"
+gem "addressable", "~> 2.9.0"
 
 # Remove whitespace from model input
 gem "auto_strip_attributes", "~> 2.5"
@@ -119,7 +119,7 @@ gem "csv", "~> 3.3"
 # provide compatible filesystem information for available storage
 gem "sys-filesystem", "~> 1.5.0", require: false
 
-gem "bcrypt", "~> 3.1.6"
+gem "bcrypt", "~> 3.1.22"
 
 gem "multi_json", "~> 1.17.0"
 gem "oj", "~> 3.16.0"
@@ -184,19 +184,19 @@ gem "rails-i18n", "~> 8.0.0"
 gem "sprockets", "~> 3.7.2" # lock sprockets below 4.0
 gem "sprockets-rails", "~> 3.5.1"
 
-gem "puma", "~> 6.5"
+gem "puma", "~> 7.2"
 gem "puma-plugin-statsd", "~> 2.0"
 gem "rack-timeout", "~> 0.7.0", require: "rack/timeout/base"
 
-gem "nokogiri", "~> 1.18.8"
+gem "nokogiri", "~> 1.19.3"
 
-gem "carrierwave", "~> 1.3.4"
+gem "carrierwave", "~> 2.2.7"
 gem "carrierwave_direct", "~> 2.1.0"
 gem "fog-aws"
 
 gem "aws-sdk-core", "~> 3.107"
 # File upload via fog + screenshots on travis
-gem "aws-sdk-s3", "~> 1.91"
+gem "aws-sdk-s3", "~> 1.208"
 
 gem "openproject-token", "~> 7.3.0"
 
@@ -225,7 +225,7 @@ gem "yabeda-prometheus-mmap", require: false
 gem "yabeda-puma-plugin"
 gem "yabeda-rails"
 
-gem "view_component", "~> 4.0.2"
+gem "view_component", "~> 4.9.0"
 # Lookbook
 gem "lookbook", "2.3.13"
 
